@@ -1,0 +1,9 @@
+{
+    "user_name": "Abhishek",
+    "ollama_url": "http://localhost:11434",
+    "ws_port": 8765,
+    "stt_mode": "auto",
+    "tts_voice_id": 1,
+    "wake_word": "hey toy",
+    "last_summary_date": "2026-05-11"
+}

@@ -1,0 +1,16 @@
+customtkinter
+speechrecognition
+pyttsx3
+requests
+websockets
+tkcalendar
+pystray
+pillow
+faster-whisper
+chromadb
+sentence-transformers
+langchain
+langchain-ollama
+langchain-community
+duckduckgo-search
+plyer

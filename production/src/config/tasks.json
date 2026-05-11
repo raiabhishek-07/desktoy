@@ -1,0 +1,100 @@
+[
+    {
+        "id": "1778263688.697571",
+        "text": "complete the application desktoy",
+        "status": "pending",
+        "duration": "3h",
+        "deadline": "2026-05-09",
+        "subtasks": [
+            {
+                "text": "1",
+                "completed": false
+            }
+        ],
+        "reminder_time": null,
+        "alerted": false,
+        "priority": "High",
+        "completion_rating": 7,
+        "improvement_notes": [
+            "need to improve the communication"
+        ],
+        "completed_at": "2026-05-09T18:38:39.426824",
+        "deadline_alerted": true
+    },
+    {
+        "id": "1778263758.8573046",
+        "text": "learinging AI",
+        "status": "pending",
+        "duration": "4 hours",
+        "deadline": "",
+        "subtasks": [
+            {
+                "text": "1",
+                "completed": false
+            },
+            {
+                "text": "2",
+                "completed": false
+            },
+            {
+                "text": "23",
+                "completed": false
+            },
+            {
+                "text": "4",
+                "completed": false
+            }
+        ],
+        "reminder_time": null,
+        "alerted": false
+    },
+    {
+        "id": "1778266053.6692777",
+        "text": "complete ui building",
+        "status": "pending",
+        "priority": "Medium",
+        "duration": "3",
+        "deadline": "2026-05-09",
+        "subtasks": [
+            {
+                "text": "ai integration",
+                "completed": true
+            },
+            {
+                "text": "ui development",
+                "completed": true
+            },
+            {
+                "text": "buying the components",
+                "completed": true
+            },
+            {
+                "text": "seetings page controlling the server port binding",
+                "completed": true
+            },
+            {
+                "text": "setting page add the api key of the google",
+                "completed": true
+            },
+            {
+                "text": "profile page",
+                "completed": true
+            },
+            {
+                "text": "esp32 settings page controll and configure the things",
+                "completed": true
+            }
+        ],
+        "reminder_time": null,
+        "alerted": false,
+        "completion_rating": 10,
+        "improvement_notes": [
+            "it was exiting project",
+            "ai logics should be learn",
+            "agentic integration need to learn",
+            "\u26a1 Speed"
+        ],
+        "completed_at": "2026-05-09T00:38:33.612763",
+        "deadline_alerted": true
+    }
+]
